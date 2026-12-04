@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest run",
-    "migrate": "npx tsx scripts/migrate-multi-event.ts"
+    "migrate": "npx tsx scripts/migrate-multi-event.ts",
+    "backup:firestore": "node scripts/backup-firestore.mjs"
   },
   "dependencies": {
     "@types/papaparse": "^5.5.2",
