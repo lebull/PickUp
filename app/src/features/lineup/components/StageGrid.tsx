@@ -1,13 +1,13 @@
 import { Fragment, useMemo, useState } from 'react'
 import type { Submission, Stage, SlotAssignment, SlotCoord } from '../../../types.ts'
 import { isBlankAssignment, getBlankLabel } from '../../../types.ts'
-import { formatTimeLabel, timeToMinutes, getStageEventType, getProjectDayNames, getScheduleEventsForDay, getStageEventSlots } from '../../../lineupUtils.ts'
+import { formatTimeLabel, timeToMinutes, getStageEventType, getProjectDayNames, getScheduleEventsForDay, getStageEventSlots } from '../lineupUtils.ts'
 import { useAppPreferences } from '../../../shared/context/AppPreferencesContext.ts'
-import { hexToTint } from '../../../stageColors.ts'
+import { hexToTint } from '../stageColors.ts'
 import type { ActiveSlot } from './DJSelectionPanel.tsx'
 import { SequentialSlotCell } from '../../../shared/components/SequentialSlotCell.tsx'
-import { buildPeekContent, hasAnyScore } from '../../../scorePeekUtils.tsx'
-import { getPeekTooltipStyle } from '../../../shared/peekTooltipPosition.ts'
+import { buildPeekContent, hasAnyScore } from '../scorePeekUtils.tsx'
+import { getPeekTooltipStyle } from '../peekTooltipPosition.ts'
 
 interface Props {
   submissions: Submission[]

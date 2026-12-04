@@ -1,9 +1,9 @@
 import { collection, doc, getDoc, getDocs, setDoc, deleteDoc } from 'firebase/firestore'
-import { auth, db } from './firebase'
-import type { Project, SlotAssignment, Assignment, SlotCoord, DJSlotAssignment } from './types'
-import { isSlotAssignment, isBlankAssignment, isSimultaneousCoord } from './types'
-import { coerceSetLength } from './types'
-import { getSubmissionConverter } from './submissionConverters'
+import { auth, db } from '../../shared/lib/firebase'
+import type { Project, SlotAssignment, Assignment, SlotCoord, DJSlotAssignment } from '../../types'
+import { isSlotAssignment, isBlankAssignment, isSimultaneousCoord } from '../../types'
+import { coerceSetLength } from '../../types'
+import { getSubmissionConverter } from '../submissions/submissionConverters'
 
 function sharedProjectsCol() {
   return collection(db, 'projects')

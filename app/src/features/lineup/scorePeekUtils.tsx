@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import type { Submission } from './types.ts'
+import type { Submission } from '../../types.ts'
 
 function fmt(n: number | null): string {
   return n === null ? '—' : n.toFixed(2)

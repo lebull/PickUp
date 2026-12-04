@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { render } from '@testing-library/react'
-import { buildPeekContent, hasAnyScore } from '../scorePeekUtils'
+import { buildPeekContent, hasAnyScore } from '../features/lineup/scorePeekUtils'
 import type { Submission } from '../types'
 
 // ── Helpers ───────────────────────────────────────────────────────────────────

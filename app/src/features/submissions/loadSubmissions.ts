@@ -1,7 +1,7 @@
 import Papa from 'papaparse'
 import { buildColIndex } from './csvColumns.ts'
 import { parseScore, computeMainScore, computeMLScore } from './scoreCalculation.ts'
-import type { Submission } from './types.ts'
+import type { Submission } from '../../types.ts'
 import { getSubmissionConverter } from './submissionConverters.ts'
 
 function str(row: string[], idx: number): string {

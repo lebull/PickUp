@@ -1,10 +1,10 @@
 import { useRef, useState, useEffect } from 'react'
 import type { Project, StageSchedule } from '../../../types.ts'
-import { exportProject } from '../../../projectStore.ts'
+import { exportProject } from '../../projects/projectStore.ts'
 import { useAppPreferences } from '../../../shared/context/AppPreferencesContext.ts'
 import { CsvImport } from '../../submissions/components/CsvImport.tsx'
-import { getProjectDayNames } from '../../../lineupUtils.ts'
-import { getSubmissionConverter } from '../../../submissionConverters.ts'
+import { getProjectDayNames } from '../../lineup/lineupUtils.ts'
+import { getSubmissionConverter } from '../../submissions/submissionConverters.ts'
 import type { Submission } from '../../../types.ts'
 
 interface Props {

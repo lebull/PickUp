@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { parseSubmissions } from '../loadSubmissions'
-import { listSubmissionConverters } from '../submissionConverters'
+import { parseSubmissions } from '../features/submissions/loadSubmissions'
+import { listSubmissionConverters } from '../features/submissions/submissionConverters'
 
 describe('parseSubmissions converter support', () => {
   it('parses legacy moonlight format with moonlight fields', () => {

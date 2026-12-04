@@ -1,7 +1,7 @@
-import type { TimeFormat } from './shared/context/AppPreferencesContext.ts'
+import type { TimeFormat } from '../../shared/context/AppPreferencesContext.ts'
 import { formatTimeLabel, getEventLabel, getSlotLabels } from './lineupUtils.ts'
-import type { DJSlotAssignment, Project, Stage } from './types.ts'
-import { isSlotAssignment } from './types.ts'
+import type { DJSlotAssignment, Project, Stage } from '../../types.ts'
+import { isSlotAssignment } from '../../types.ts'
 
 export interface AssignmentDisplayContext {
   stageName: string

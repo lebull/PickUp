@@ -9,10 +9,10 @@ import type { ActiveSlot } from './DJSelectionPanel.tsx'
 import type { Stage, SlotAssignment, SlotCoord, Assignment } from '../../../types.ts'
 import { isSimultaneousCoord, isSlotAssignment } from '../../../types.ts'
 import { SplitPane } from '../../../shared/components/SplitPane.tsx'
-import { getProjectDayNames, getSlotLabels } from '../../../lineupUtils.ts'
-import { hexToTint } from '../../../stageColors.ts'
+import { getProjectDayNames, getSlotLabels } from '../lineupUtils.ts'
+import { hexToTint } from '../stageColors.ts'
 import { useAppPreferences } from '../../../shared/context/AppPreferencesContext.ts'
-import { getSubmissionConverter } from '../../../submissionConverters.ts'
+import { getSubmissionConverter } from '../../submissions/submissionConverters.ts'
 
 export function LineupView() {
   const { project, setProject, submissions, rowCountMismatch, setRowCountMismatch } = useProjectContext()

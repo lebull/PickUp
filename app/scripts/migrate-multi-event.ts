@@ -18,8 +18,8 @@
 import * as fs from 'node:fs'
 import * as path from 'node:path'
 import process from 'node:process'
-import { migrateProject } from '../src/migrateMultiEvent.ts'
-import type { LegacyProject } from '../src/migrateMultiEvent.ts'
+import { migrateProject } from '../src/features/projects/migrateMultiEvent.ts'
+import type { LegacyProject } from '../src/features/projects/migrateMultiEvent.ts'
 
 function main() {
   const args = process.argv.slice(2)

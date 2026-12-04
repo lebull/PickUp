@@ -1,5 +1,5 @@
 import { collection, doc, getDocs, limit, query, setDoc, where } from 'firebase/firestore'
-import { db } from './firebase.ts'
+import { db } from '../../shared/lib/firebase.ts'
 
 async function resolveUid(target: string): Promise<string> {
   const normalized = target.trim()

@@ -1,4 +1,4 @@
-import type { MainScore, MLScore } from './scoreCalculation.ts'
+import type { MainScore, MLScore } from './features/submissions/scoreCalculation.ts'
 
 export const SET_LENGTH_OPTIONS = [20, 30, 45, 60, 90, 120] as const
 export type SetLength = (typeof SET_LENGTH_OPTIONS)[number]

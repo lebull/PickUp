@@ -5,10 +5,10 @@ import { isBlankAssignment, getBlankLabel, isSlotAssignment, isSimultaneousCoord
 import { SplitPane } from '../../../shared/components/SplitPane.tsx'
 import { SubmissionDetail } from '../../submissions/components/SubmissionDetail.tsx'
 import { useAppPreferences } from '../../../shared/context/AppPreferencesContext.ts'
-import { getEventLabel, getSlotLabels, getStageEventType, formatTimeLabel } from '../../../lineupUtils.ts'
+import { getEventLabel, getSlotLabels, getStageEventType, formatTimeLabel } from '../../lineup/lineupUtils.ts'
 import { DJSelectionPanel } from '../../lineup/components/DJSelectionPanel.tsx'
 import type { ActiveSlot } from '../../lineup/components/DJSelectionPanel.tsx'
-import { getAssignmentDisplayContext } from '../../../declinedContext.ts'
+import { getAssignmentDisplayContext } from '../../lineup/declinedContext.ts'
 
 // ── Data helpers ─────────────────────────────────────────────────────────────
 

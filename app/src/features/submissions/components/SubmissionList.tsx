@@ -1,7 +1,7 @@
 import { useEffect, useMemo } from 'react'
 import type { RefObject } from 'react'
 import type { Submission, Stage, SlotAssignment } from '../../../types.ts'
-import { hexToTint } from '../../../stageColors.ts'
+import { hexToTint } from '../../lineup/stageColors.ts'
 
 export type SortField = 'main' | 'ml' | 'number' | null
 export type SortDir = 'asc' | 'desc'

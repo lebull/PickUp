@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { signOut } from 'firebase/auth'
-import { auth } from '../../../firebase.ts'
+import { auth } from '../../../shared/lib/firebase.ts'
 
 type LogoutButtonProps = {
   className?: string

@@ -1,9 +1,9 @@
 import { beforeEach, describe, it, expect, vi } from 'vitest'
 import { setDoc } from 'firebase/firestore'
-import { normalizeProject, applySetAcceptanceStatus, applyReplaceWithDeclineHistory, createProject } from '../projectStore'
+import { normalizeProject, applySetAcceptanceStatus, applyReplaceWithDeclineHistory, createProject } from '../features/projects/projectStore'
 import type { Project, SlotCoord } from '../types'
 
-vi.mock('../firebase', () => ({ auth: { currentUser: { uid: 'user-123' } }, db: {} }))
+vi.mock('../shared/lib/firebase', () => ({ auth: { currentUser: { uid: 'user-123' } }, db: {} }))
 vi.mock('firebase/firestore', () => ({
   collection: vi.fn(() => 'projects'),
   doc: vi.fn((...args) => args),

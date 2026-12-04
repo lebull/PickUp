@@ -6,7 +6,7 @@ import {
   deleteProject,
   exportProject,
   importProjectFromFile,
-} from '../../../projectStore.ts'
+} from '../projectStore.ts'
 import { LogoutButton } from '../../auth/components/LogoutButton.tsx'
 
 export function ProjectList() {

@@ -7,7 +7,7 @@ import { SubmissionDetail } from './SubmissionDetail.tsx'
 import { useAppPreferences } from '../../../shared/context/AppPreferencesContext.ts'
 import { SplitPane } from '../../../shared/components/SplitPane.tsx'
 import { isSlotAssignment } from '../../../types.ts'
-import { getSubmissionConverter } from '../../../submissionConverters.ts'
+import { getSubmissionConverter } from '../submissionConverters.ts'
 function SubmissionDetailRoute() {
   const { djIndex } = useParams<{ djIndex: string }>()
   const { submissions } = useProjectContext()
