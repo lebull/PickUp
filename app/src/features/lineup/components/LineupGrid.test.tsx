@@ -2,9 +2,9 @@ import { describe, it, expect, vi } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import React from 'react'
-import { LineupGrid } from '../features/lineup/components/LineupGrid'
-import { AppPreferencesContext } from '../shared/context/AppPreferencesContext'
-import type { Submission, Stage, SlotAssignment } from '../types'
+import { LineupGrid } from './LineupGrid'
+import { AppPreferencesContext } from '../../../shared/context/AppPreferencesContext'
+import type { Submission, Stage, SlotAssignment } from '../../../types'
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 

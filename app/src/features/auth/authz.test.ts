@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { hasCoordinatorRole } from '../features/auth/authz.ts'
+import { hasCoordinatorRole } from './authz.ts'
 
 describe('hasCoordinatorRole', () => {
   it('accepts roles map claim', () => {

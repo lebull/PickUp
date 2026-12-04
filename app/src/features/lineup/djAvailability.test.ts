@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { isDJAvailableOnEvening, isDJUnavailableOnEvening } from '../features/lineup/djAvailability.ts'
+import { isDJAvailableOnEvening, isDJUnavailableOnEvening } from './djAvailability.ts'
 
 // ── isDJAvailableOnEvening ────────────────────────────────────────────────────
 

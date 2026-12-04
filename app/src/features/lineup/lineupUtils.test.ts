@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { formatTimeLabel, getEveningTimeAxis, getSlotLabels, getSimultaneousRowRange, getProjectDayNames } from '../features/lineup/lineupUtils.ts'
-import type { Stage } from '../types.ts'
+import { formatTimeLabel, getEveningTimeAxis, getSlotLabels, getSimultaneousRowRange, getProjectDayNames } from './lineupUtils.ts'
+import type { Stage } from '../../types.ts'
 
 describe('formatTimeLabel', () => {
   it('passes 24h strings through unchanged', () => {

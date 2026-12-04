@@ -1,8 +1,8 @@
 import { describe, it, expect, vi } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { StageConfigPanel } from '../features/lineup/components/StageConfigPanel'
-import type { Stage } from '../types'
+import { StageConfigPanel } from './StageConfigPanel'
+import type { Stage } from '../../../types'
 
 function makeSequentialStage(): Stage {
   return {

@@ -1,9 +1,9 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { render, screen, fireEvent, waitFor, within } from '@testing-library/react'
-import { ProjectContext } from '../shared/context/ProjectContext'
-import { ResultsList } from '../features/results/components/ResultsList'
-import { AppPreferencesContext } from '../shared/context/AppPreferencesContext'
-import type { Project, Stage, Submission } from '../types'
+import { ProjectContext } from '../../../shared/context/ProjectContext'
+import { ResultsList } from './ResultsList'
+import { AppPreferencesContext } from '../../../shared/context/AppPreferencesContext'
+import type { Project, Stage, Submission } from '../../../types'
 
 function makeSubmission(id: string, name: string, overrides: Partial<Submission> = {}): Submission {
   return {
@@ -86,8 +86,8 @@ function makeProject(): Project {
 }
 
 function renderResults(project: Project, submissions: Submission[], hiddenNames = false, extraContext: { setAcceptanceStatus?: ReturnType<typeof vi.fn>; replaceWithDeclineHistory?: ReturnType<typeof vi.fn> } = {}) {
-  const setAcceptanceStatus = (extraContext.setAcceptanceStatus ?? vi.fn()) as (slotCoord: import('../types').SlotCoord, status: 'pending' | 'yes' | 'no') => void
-  const replaceWithDeclineHistory = (extraContext.replaceWithDeclineHistory ?? vi.fn()) as (slotCoord: import('../types').SlotCoord, newSubmissionNumber: string) => void
+  const setAcceptanceStatus = (extraContext.setAcceptanceStatus ?? vi.fn()) as (slotCoord: import('../../../types').SlotCoord, status: 'pending' | 'yes' | 'no') => void
+  const replaceWithDeclineHistory = (extraContext.replaceWithDeclineHistory ?? vi.fn()) as (slotCoord: import('../../../types').SlotCoord, newSubmissionNumber: string) => void
   return render(
     <AppPreferencesContext.Provider
       value={{

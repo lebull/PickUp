@@ -5,7 +5,7 @@ import {
   AppPreferencesContext,
   useAppPreferences,
   useAppPreferencesState,
-} from '../shared/context/AppPreferencesContext'
+} from './AppPreferencesContext'
 
 describe('AppPreferencesContext', () => {
   it('throws when useAppPreferences is called outside provider', () => {

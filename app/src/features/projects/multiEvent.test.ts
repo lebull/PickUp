@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
-import { getEveningTimeAxis, eventsOverlap } from '../features/lineup/lineupUtils.ts'
-import type { Stage } from '../types.ts'
-import { migrateProject, type LegacyStageSchedule } from '../features/projects/migrateMultiEvent.ts'
+import { getEveningTimeAxis, eventsOverlap } from '../lineup/lineupUtils.ts'
+import type { Stage } from '../../types.ts'
+import { migrateProject, type LegacyStageSchedule } from './migrateMultiEvent.ts'
 
 // ── Helper ────────────────────────────────────────────────────────────────────
 
